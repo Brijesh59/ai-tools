@@ -20,6 +20,7 @@ This is a living list — updated as I discover better tools.
 ## 🎙 Voice & Capture
 
 - **[Superwhisper](https://superwhisper.com/)** — Instant voice-to-text for capturing ideas and writing with speech.
+- **[Adobe Podcast](https://podcast.adobe.com/en/enhance)** - Enhance audio, remove background noise etc
 
 ---
 
